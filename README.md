@@ -23,7 +23,7 @@ O menu inicial (`/`) mostra um card por setor. A contagem de painéis e o cadead
 | Setor | Rota | Senha | Configuração | Painéis hoje |
 |---|---|---|---|---|
 | Entrega | `/entrega` | não | `src/config/deliveryDashboards.js` | Remuneração Entrega (externo) |
-| Comercial | `/comercial` | não | `src/config/dashboards.js` | Crítica Online 3.0, Remuneração, Não compradores, Acompanhamento de Tarefas, Minha rota, Distribuição de Cerveja (todos externos) + Acervo de artes + Acompanhamento +LN |
+| Comercial | `/comercial` | não | `src/config/dashboards.js` | Crítica Online 3.0, Remuneração, Não compradores, Acompanhamento de Tarefas, Minha rota, Distribuição de Cerveja (todos externos) + Acervo de artes |
 | Segurança | `/seguranca` | sim | `src/config/securityDashboards.js` | Prontuário Condutor DPO (Power BI) |
 | Financeiro | `/financeiro` | sim | `src/config/financeDashboards.js` | Acompanhamento Cobrança (externo) |
 | Gente e Gestão | `/gente-e-gestao` | sim | `src/config/peopleDashboards.js` | Acompanhamento de Absenteísmo (Power BI) |
